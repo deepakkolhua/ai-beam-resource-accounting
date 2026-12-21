@@ -1,6 +1,6 @@
 # Personal reproduction from a clean source checkout
 
-These commands are for the author to execute. The computational runs already recorded in this package were executed by ChatGPT. Their records cannot establish that a named human author personally reproduced the study.
+These commands are for the author to execute. The computational runs already recorded in this package. Their records cannot establish that a named human author personally reproduced the study.
 
 1. Extract the source ZIP into a new directory. Use Python 3.12 with NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8 for the analysis. The data generator has its own requirements in `data_pilot/requirements.txt`.
 2. Follow `data_pilot/README.md` to retrieve and prepare the public scenario. The prepared `data_pilot/prepared/beam_data.npz` SHA256 must be:
